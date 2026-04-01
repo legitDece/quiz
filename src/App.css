@@ -1,0 +1,103 @@
+/* General Styles */
+html {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #000000;
+  min-height: 100vh;
+}
+
+/* Header Styles */
+header {
+  color: white;
+  width: 100%;
+  text-align: center;
+}
+
+nav a {
+  color: wheat;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Form Styles */
+form {
+  max-width: 400px;
+  width: 100%;
+  margin: 20px 0;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  color: white;
+}
+
+form input {
+  width: 400px;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  color: white;
+  background-color: #333;
+}
+
+form button {
+  color: white;
+  padding: 10px 15px 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  background-color: #000000;
+  border-color: white;
+}
+
+/* Question Styles */
+h2 {
+  text-align: center;
+  width: 100%;
+  margin-top: 30px;
+  color: white
+}
+
+p {
+  text-align: center;
+  width: 100%;
+  color: white;
+}
+
+button {
+  color: white;
+  padding: 20px;
+  margin-right: 10px;
+  border-radius: 5px;
+  background-color: #333;
+  border-color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #777;
+}
+
+.artwork {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.artwork img {
+  max-width: 30%;
+  border-radius: 10px;
+}
+
+.artwork p {
+  margin: 5px 0;
+  text-align: center;
+}
